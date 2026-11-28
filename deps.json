@@ -1,0 +1,20 @@
+{
+ "generated": "2026-11-28T13:33:39Z",
+ "commit": "2ee22d5467041c48dd432c3e4c2a9d6021753bb1",
+ "open": {
+  "critical": 0,
+  "high": 0,
+  "moderate": 0,
+  "low": 0
+ },
+ "open-count": 0,
+ "suppressed": {
+  "critical": 0,
+  "high": 0,
+  "moderate": 0,
+  "low": 0
+ },
+ "suppressed-count": 0,
+ "findings-count": 0,
+ "findings": []
+}

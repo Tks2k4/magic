@@ -1,13 +1,13 @@
 {
- "generated": "2026-12-05T13:29:02Z",
- "commit": "1a26bcfce8ed9202c1554cb64f75a1a2ccb15ec2",
+ "generated": "2026-12-05T22:44:10Z",
+ "commit": "161ac3c511cabc269c85471f03f8280fded216d9",
  "open": {
-  "critical": 1,
-  "high": 3,
+  "critical": 0,
+  "high": 0,
   "moderate": 0,
   "low": 0
  },
- "open-count": 4,
+ "open-count": 0,
  "suppressed": {
   "critical": 0,
   "high": 0,
@@ -15,51 +15,6 @@
   "low": 0
  },
  "suppressed-count": 0,
- "findings-count": 4,
- "findings": [
-  {
-   "ecosystem": "npm",
-   "package": "cross-spawn",
-   "version": "7.0.0 - 7.1.0",
-   "severity": "critical",
-   "advisory": "https://github.com/advisories/GHSA-ghv9-86vm-4v8m",
-   "projects": 1,
-   "suppressed": false,
-   "reason": null,
-   "fix": true
-  },
-  {
-   "ecosystem": "npm",
-   "package": "dompurify",
-   "version": "<3.5.0",
-   "severity": "high",
-   "advisory": "https://github.com/advisories/GHSA-hrxw-jjj6-2g2j",
-   "projects": 1,
-   "suppressed": false,
-   "reason": null,
-   "fix": true
-  },
-  {
-   "ecosystem": "npm",
-   "package": "minimatch",
-   "version": "7.4.0 - 11.0.9",
-   "severity": "high",
-   "advisory": "https://github.com/advisories/GHSA-cf2h-pxjq-68xw",
-   "projects": 1,
-   "suppressed": false,
-   "reason": null,
-   "fix": true
-  },
-  {
-   "ecosystem": "npm",
-   "package": "ws",
-   "version": "7.0.0 - 7.5.13",
-   "severity": "high",
-   "advisory": "https://github.com/advisories/GHSA-37g9-w4hg-h9qr",
-   "projects": 1,
-   "suppressed": false,
-   "reason": null,
-   "fix": true
-  }
- ]
+ "findings-count": 0,
+ "findings": []
 }

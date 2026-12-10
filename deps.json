@@ -1,13 +1,13 @@
 {
- "generated": "2026-12-09T18:00:46Z",
+ "generated": "2026-12-10T19:52:13Z",
  "commit": "161ac3c511cabc269c85471f03f8280fded216d9",
  "open": {
   "critical": 0,
-  "high": 0,
+  "high": 1,
   "moderate": 0,
   "low": 0
  },
- "open-count": 0,
+ "open-count": 1,
  "suppressed": {
   "critical": 0,
   "high": 0,
@@ -15,6 +15,17 @@
   "low": 0
  },
  "suppressed-count": 0,
- "findings-count": 0,
- "findings": []
+ "findings-count": 1,
+ "findings": [
+  {
+   "ecosystem": "nuget",
+   "package": "Microsoft.Bcl.Cryptography",
+   "version": "10.0.2",
+   "severity": "high",
+   "advisory": "https://github.com/advisories/GHSA-jhxf-6qff-p2jg",
+   "projects": 7,
+   "suppressed": false,
+   "reason": null
+  }
+ ]
 }

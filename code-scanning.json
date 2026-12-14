@@ -1,15 +1,15 @@
 {
-  "generated": "2026-12-14T21:36:47Z",
-  "commit": "161ac3c511cabc269c85471f03f8280fded216d9",
-  "open-count": 38,
+  "generated": "2026-12-14T23:22:40Z",
+  "commit": "ff40f068cc9659cebbb840da8273146df2800e8a",
+  "open-count": 30,
   "dismissed-count": 0,
-  "fixed-count": 1,
+  "fixed-count": 9,
   "open": {
     "critical": 7,
-    "high": 15,
-    "medium": 15,
+    "high": 16,
+    "medium": 6,
     "low": 1,
-    "error": 33,
+    "error": 25,
     "warning": 5,
     "note": 0
   }

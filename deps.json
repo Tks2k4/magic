@@ -1,13 +1,13 @@
 {
- "generated": "2026-12-21T11:58:58Z",
- "commit": "ff40f068cc9659cebbb840da8273146df2800e8a",
+ "generated": "2026-12-21T23:38:22Z",
+ "commit": "f7ed89c68daff19ee582c74ce8d14d8d49bca897",
  "open": {
   "critical": 0,
-  "high": 1,
+  "high": 2,
   "moderate": 0,
   "low": 0
  },
- "open-count": 1,
+ "open-count": 2,
  "suppressed": {
   "critical": 0,
   "high": 0,
@@ -15,7 +15,7 @@
   "low": 0
  },
  "suppressed-count": 0,
- "findings-count": 1,
+ "findings-count": 2,
  "findings": [
   {
    "ecosystem": "nuget",
@@ -24,6 +24,16 @@
    "severity": "high",
    "advisory": "https://github.com/advisories/GHSA-jhxf-6qff-p2jg",
    "projects": 7,
+   "suppressed": false,
+   "reason": null
+  },
+  {
+   "ecosystem": "nuget",
+   "package": "YamlDotNet",
+   "version": "18.1.0",
+   "severity": "high",
+   "advisory": "https://github.com/advisories/GHSA-r5w3-c3gf-w53h",
+   "projects": 13,
    "suppressed": false,
    "reason": null
   }
